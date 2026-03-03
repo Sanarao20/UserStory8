@@ -1,0 +1,46 @@
+2026-03-03 00:06:05,205 - ERROR - Error loading subscriptions file: [Errno 2] No such file or directory: '../data/subscriptions.csv'
+2026-03-03 00:06:05,206 - ERROR - Error loading usage file: [Errno 2] No such file or directory: '../data/usage.csv'
+2026-03-03 00:24:43,876 [INFO] main: Starting Subscription Billing & Status Evaluation Engine...
+2026-03-03 00:24:43,893 [ERROR] src.loader: Failed to load subscriptions: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+2026-03-03 00:24:43,896 [ERROR] src.loader: Failed to load usage: [Errno 2] No such file or directory: 'data/usage.csv'
+2026-03-03 00:24:43,897 [ERROR] main: No subscriptions loaded; exiting.
+2026-03-03 00:25:13,692 [INFO] main: Starting Subscription Billing & Status Evaluation Engine...
+2026-03-03 00:25:13,696 [ERROR] src.loader: Failed to load subscriptions: [Errno 2] No such file or directory: 'data/subscriptions.csv'
+2026-03-03 00:25:13,711 [INFO] src.loader: Loaded 48 usage records.
+2026-03-03 00:25:13,711 [ERROR] main: No subscriptions loaded; exiting.
+2026-03-03 00:25:26,891 [INFO] main: Starting Subscription Billing & Status Evaluation Engine...
+2026-03-03 00:25:26,896 [INFO] src.loader: Loaded 30 subscriptions.
+2026-03-03 00:25:26,899 [INFO] src.loader: Loaded 48 usage records.
+2026-03-03 00:25:26,910 [WARNING] src.usage_aggregator: Skipping invalid usage date: invalid_date for subscription S001
+2026-03-03 00:25:26,910 [WARNING] src.usage_aggregator: Skipping invalid usage date: 2024-02-28 for subscription S002
+2026-03-03 00:25:26,911 [WARNING] src.usage_aggregator: Skipping invalid usage date: 2024-04-01 for subscription S003
+2026-03-03 00:25:26,911 [WARNING] src.usage_aggregator: Skipping invalid usage date: 2024-03-32 for subscription S006
+2026-03-03 00:25:26,912 [WARNING] src.usage_aggregator: Skipping invalid usage date: not_a_date for subscription S008
+2026-03-03 00:25:26,929 [INFO] src.usage_aggregator: Aggregated usage for 30 subscriptions.
+2026-03-03 00:26:13,460 [INFO] main: Starting Subscription Billing & Status Evaluation Engine...
+2026-03-03 00:26:13,464 [INFO] src.loader: Loaded 30 subscriptions.
+2026-03-03 00:26:13,466 [INFO] src.loader: Loaded 48 usage records.
+2026-03-03 00:26:13,479 [WARNING] src.usage_aggregator: Skipping invalid usage date: invalid_date for subscription S001
+2026-03-03 00:26:13,479 [WARNING] src.usage_aggregator: Skipping invalid usage date: 2024-02-28 for subscription S002
+2026-03-03 00:26:13,479 [WARNING] src.usage_aggregator: Skipping invalid usage date: 2024-04-01 for subscription S003
+2026-03-03 00:26:13,480 [WARNING] src.usage_aggregator: Skipping invalid usage date: 2024-03-32 for subscription S006
+2026-03-03 00:26:13,480 [WARNING] src.usage_aggregator: Skipping invalid usage date: not_a_date for subscription S008
+2026-03-03 00:26:13,482 [INFO] src.usage_aggregator: Aggregated usage for 30 subscriptions.
+2026-03-03 00:26:13,496 [INFO] src.reporter: Saved 30 billing records to billing_output.csv.
+2026-03-03 00:26:13,506 [INFO] src.reporter: Saved billing summary to billing_summary.json.
+2026-03-03 00:26:13,507 [INFO] main: Billing run completed successfully.
+2026-03-03 00:36:22,912 - ERROR - Error loading subscriptions: [Errno 2] No such file or directory: '../data/subscriptions.csv'
+2026-03-03 00:36:22,912 - ERROR - Error loading usage: [Errno 2] No such file or directory: '../data/usage.csv'
+2026-03-03 00:36:52,307 - ERROR - Error loading subscriptions: [Errno 2] No such file or directory: '../data/subscriptions.csv'
+2026-03-03 00:36:52,307 - ERROR - Error loading usage: [Errno 2] No such file or directory: '../data/usage.csv'
+2026-03-03 00:37:07,239 - ERROR - Error loading subscriptions: [Errno 2] No such file or directory: '../data/subscriptions.csv'
+2026-03-03 00:37:07,239 - ERROR - Error loading usage: [Errno 2] No such file or directory: '../data/usage.csv'
+2026-03-03 00:39:01,364 - ERROR - Error loading subscriptions: [Errno 2] No such file or directory: '../data/subscriptions.csv'
+2026-03-03 00:39:01,364 - ERROR - Error loading usage: [Errno 2] No such file or directory: '../data/usage.csv'
+2026-03-03 00:46:07,472 - INFO - Billing process started
+2026-03-03 00:46:07,473 - INFO - Loaded 30 subscriptions
+2026-03-03 00:46:07,473 - INFO - Loaded 48 usage records
+2026-03-03 00:46:07,488 - WARNING - Invalid date skipped: {'subscription_id': 'S001', 'usage_date': 'invalid_date', 'data_used_gb': 10.0}
+2026-03-03 00:46:07,488 - WARNING - Invalid date skipped: {'subscription_id': 'S006', 'usage_date': '2024-03-32', 'data_used_gb': 15.0}
+2026-03-03 00:46:07,488 - WARNING - Invalid date skipped: {'subscription_id': 'S008', 'usage_date': 'not_a_date', 'data_used_gb': 30.0}
+2026-03-03 00:46:07,490 - INFO - Billing process completed successfully
